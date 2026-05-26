@@ -41,6 +41,7 @@ def load_config(config_path):
         'startString': start_string,
         'startDate': start_date,
         'end': end,
+        'documentType': content.get('documentType', 'report'),  # Added for web interface
         '_raw': content,
     }
 

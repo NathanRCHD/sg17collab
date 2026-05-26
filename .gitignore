@@ -1,0 +1,73 @@
+# ============================================
+# Python
+# ============================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+*.venv
+
+# ============================================
+# Flask / Web App
+# ============================================
+instance/
+.env
+.flaskenv
+
+# Fichiers temporaires générés par web-app
+auto-doc-latex/web-app/temp/*
+!auto-doc-latex/web-app/temp/.gitkeep
+!auto-doc-latex/web-app/temp/README.md
+
+# Logs Flask
+auto-doc-latex/web-app/flask.log
+auto-doc-latex/web-app/*.log
+
+# ============================================
+# LaTeX
+# ============================================
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.pdf
+
+# Fichiers générés par les scripts (ne pas commit)
+auto-doc-latex/wp_doc_template/chapters/results/*.tex
+auto-doc-latex/question_doc_template/chapters/results/*.tex
+auto-doc-latex/question_doc_template/chapters/variables/*.tex
+
+# ZIPs de test
+*.zip
+!auto-doc-latex/web-app/static/**/*.zip
+
+# ============================================
+# IDE / Editeurs
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ============================================
+# OS
+# ============================================
+Thumbs.db
+desktop.ini
+
+# ============================================
+# Logs
+# ============================================
+*.log
+logs/

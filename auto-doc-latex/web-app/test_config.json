@@ -1,0 +1,10 @@
+{
+  "documentType": "report",
+  "group": 17,
+  "workingParty": 1,
+  "place": "Geneva",
+  "start": "2026/06/03",
+  "end": "2026/06/11",
+  "sessions": 1,
+  "meetingDays": ["2026/06/10"]
+}
